@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;     
+}
+
+body {
+     background-color: #f8fafc;
+}
+body {
+  background: linear-gradient(
+    135deg,
+    #e0f2fe,  /* light sky blue */
+    #f1f5f9   /* soft gray */
+  );
+}
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.title {
+    font-size: 1.5rem;
+    display: flex;
+}
+h1 {
+    color: #1e293b;
+}
+
+.register, .login {
+    padding: 20px 50px;
+}
+
+.container {
+    width: 450px;
+    overflow: hidden;
+    max-width: 90vw;
+    background-color: #fff;
+    height: fit-content;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    display: flex;
+    position: relative;
+}
+
+.social-icons {
+    margin: 10px 0;
+}
+.social-icons a {
+    display: inline-flex;
+    margin-top: 20px;
+    height: 50px;
+    width: 50px;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    justify-content: center;
+    align-items: center;
+    line-height: 1;
+    text-decoration: none;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+.social-icons a:hover {
+    transform: translateY(-2px);
+}
+
+.or a {
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.input-boxes {
+    display: flex;
+    flex-direction: column;
+}
+
+.or a, .forgot-login a, .have-account a {
+    color: #334155;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.input-login {
+    margin: 10px 0;
+    padding: 10px 10px;
+    font-size: 20px;
+    border-radius: 7px;
+    border: 1px solid #cbd5e1;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+input:focus {
+    outline: none;
+    transform: translateY(-2px);
+    border-color: black;
+}
+
+.forgot-login {
+    margin: 0 auto;
+}
+
+button {
+    background-color: #475569;
+    color: #fff;
+    padding: 10px 60px;
+    border: none;
+    border-radius: 7px;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #334155;
+    transform: translateY(-3px);
+}
+
+.have-account {
+    margin-top: 20px;
+
+}
+
+.have-account a:hover {
+    color: #2563eb;
+}
+
+.forms {
+    display: flex;
+    flex-direction: row;
+    width: 200%;
+    transition: transform 0.5s ease;
+}
+
+.form-container {
+    width: 50%;
+}
+
+.container.active .forms {
+    transform: translateX(-50%);
+}
+
+
+@media (max-width: 768px) {
+
+    .wrapper {
+        padding: 10px;
+        height: auto;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 420px;
+        border-radius: 16px;
+    }
+    .forms {
+        width: 200%;
+        display: flex;
+    }
+
+    .form-container {
+        width: 50%;
+        padding: 20px 30px;
+    }
+
+    h1 {
+        font-size: 1.4rem;
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .social-icons a {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+        margin: 0;
+        margin-right: 13px;
+    }
+
+    .or a {
+        font-size: 0.85rem;
+        display: block;
+        margin: 10px 0;
+    }
+
+    .input-login {
+        font-size: 15px;
+        padding: 9px 10px;
+    }
+
+    button {
+        padding: 10px 40px;
+        font-size: 0.95rem;
+    }
+
+    .forgot-login,
+    .have-account {
+        font-size: 0.85rem;
+    }
+    .forgot-login a{
+        font-size: 0.85rem;
+    }
+}
